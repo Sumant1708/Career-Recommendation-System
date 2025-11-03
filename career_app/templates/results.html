@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Career Results</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h2>Top Career Recommendations</h2>
+    <ul class="result">
+      {% for career, prob in results %}
+        <li class="li-result">{{ career }} — {{ prob }}%</li>
+      {% endfor %}
+    </ul>
+    <a class="back-butn" href="{% url 'service' %}">Back to Career Form</a>
+  </div>
+</body>
+</html>
