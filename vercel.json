@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "aicareerudi/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "aicareerudi/wsgi.py"
+    }
+  ]
+}
